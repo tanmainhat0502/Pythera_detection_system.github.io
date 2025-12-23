@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pythera AI Detection System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Pythera AI Detection System - An intelligent detection platform powered by artificial intelligence."
+  />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- NAV -->
+    <header class="nav">
+      <div class="nav-inner">
+        <div class="nav-logo">
+          <img src="images/logo.jpg" alt="Pythera AI" class="nav-logo-badge">
+          <div>
+            <div class="nav-title">Pythera AI Detection System</div>
+            <div class="nav-subtitle">AI-powered vision platform for detection & monitoring</div>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#overview" class="nav-link">Overview</a>
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#tech" class="nav-link">Technology</a>
+          <a href="#demo" class="nav-link">Demo Videos</a>
+          <a href="#evaluation" class="nav-link">Performance</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="hero-eyebrow">
+                <div class="hero-eyebrow-dot"></div>
+                PYTHERA · AI DETECTION
+                <span style="opacity: 0.7;">v1.0</span>
+              </div>
+              <h1 class="hero-title">
+                A <span>Multi-task AI Vision</span> platform for advanced <span>Computer Vision</span> applications
+              </h1>
+              <p class="hero-tagline">
+                Unified platform integrating six core capabilities: Object Detection, Multi-Object Tracking, Line Crossing & Counting, 
+                Human Pose Estimation, Fall Detection, Fire/Smoke Detection, and Face Recognition — optimized for real-time inference.
+              </p>
+
+              <div class="hero-metadata">
+                <div class="meta-chip">
+                  <span class="meta-dot"></span>
+                  Real-time inference & streaming
+                </div>
+                <div class="meta-chip">
+                  <span class="meta-dot"></span>
+                  Data & Input Pipeline
+                </div>
+                <div class="meta-chip">
+                    <span class="meta-dot"></span>
+                    Model Optimization & Acceleration
+                </div>
+                <div class="meta-chip">
+                    <span class="meta-dot"></span>
+                    System Architecture & Scalability
+                </div>
+                <div class="meta-chip">
+                    <span class="meta-dot"></span>
+                    Deployment & MLOps
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <a href="#demo" class="btn btn-primary">
+                  <span class="btn-icon">▶</span>
+                  Watch Demo Videos
+                </a>
+                <a href="#overview" class="btn btn-outline">
+                  <span class="btn-icon">ℹ</span>
+                  View Project Details
+                </a>
+                <a href="#diagrams" class="btn btn-outline">
+                    <span class="btn-icon">🏗</span>
+                    View System Architecture
+                  </a>
+              </div>
+            </div>
+
+            <!-- Visual panel removed per request -->
+          </div>
+        </div>
+      </section>
+
+      <!-- OVERVIEW -->
+      <section id="overview">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Problem Statement & Objectives</h2>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <h3 class="card-headline">Problem Statement</h3>
+              <p class="card-description text-justify">
+                Traditional CCTV systems lack real-time intelligent analysis capabilities. Enterprises require immediate detection and alerting 
+                for security, safety, and operational monitoring with minimal latency.
+              </p>
+              <ul class="bullet-list text-justify">
+                <li>Heterogeneous camera streams with varying quality and formats.</li>
+                <li>High-volume video processing requirements exceeding manual monitoring capacity.</li>
+                <li>Need for unified multi-task vision platform supporting concurrent inference.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="card-headline">Objectives</h3>
+              <p class="card-description text-justify">
+                Develop a unified AI vision platform with high accuracy, low latency, and flexible deployment for real-time multi-task inference.
+              </p>
+              <ul class="bullet-list text-justify">
+                <li>Accurate multi-task inference: detection, tracking, counting, pose estimation, fall detection, fire/smoke detection, face recognition.</li>
+                <li>Low-latency concurrent processing of multiple camera streams with stable performance.</li>
+                <li>Scalable deployment: on-premise (GPU/CPU) or cloud infrastructure with REST/gRPC APIs.</li>
+              </ul>
+              <div class="badge-row mt-3">
+                <span class="badge">Real-time</span>
+                <span class="badge">Multi-task</span>
+                <span class="badge">Scalable</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">What System Can Do</h2>
+            </div>
+          </div>
+
+          <div class="features-grid text-justify">
+            <div class="feature-card">
+              <div class="card-label">01 · Detection</div>
+              <div class="card-title-sm">Multi-class Object Detection</div>
+              <p class="card-text-sm">Object localization with bounding boxes and confidence scores for multiple classes.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="card-label">02 · Tracking</div>
+              <div class="card-title-sm">Multi-Object Tracking</div>
+              <p class="card-text-sm">Persistent ID assignment and trajectory tracking across video frames.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="card-label">03 · Counting</div>
+              <div class="card-title-sm">Line Crossing & Counting</div>
+              <p class="card-text-sm">Virtual zone/line-based counting for traffic analytics and access control.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="card-label">04 · Pose</div>
+              <div class="card-title-sm">Pose Estimation & Fall Detection</div>
+              <p class="card-text-sm">Human keypoint estimation and fall event detection for safety monitoring.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="card-label">05 · Fire Detection</div>
+              <div class="card-title-sm">Fire & Smoke Detection</div>
+              <p class="card-text-sm">Early fire and smoke detection for rapid emergency response.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="card-label">06 · Face Recognition</div>
+              <div class="card-title-sm">Face Recognition & Verification</div>
+              <p class="card-text-sm">Identity verification with whitelist/blacklist support for access control.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SYSTEM DIAGRAMS -->
+      <section id="diagrams">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">High-Level & Detailed Diagrams</h2>
+            </div>
+          </div>
+
+          <div class="media-card">
+            <img src="images/overview.png" alt="High-level system overview diagram" />
+            <div class="media-caption">
+              <strong>High-Level System Overview</strong><br>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- METHODS & ARCHITECTURE -->
+      <section id="methods">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">How System Was Built</h2>
+            </div>
+          </div>
+
+          <div class="two-col text-justify">
+            <div class="card">
+              <h3 class="card-headline">Pipeline & Methodology</h3>
+              <p class="card-description">
+                Unified vision pipeline supporting concurrent multi-task inference on single video streams:
+              </p>
+              <ul class="bullet-list">
+                <li>Video ingestion from RTSP streams and cameras with frame normalization.</li>
+                <li>Preprocessing: resizing, lighting normalization, and aspect ratio preservation.</li>
+                <li>Multi-task inference pipeline: detection, tracking, counting, pose estimation, fall detection, fire/smoke detection, face recognition.</li>
+                <li>Containerized deployment with TensorRT optimization for GPU acceleration.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="card-headline">System Architecture</h3>
+              <p class="card-description">
+                Modular microservices architecture enabling scalability and model interchangeability:
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Ingestion Layer</strong>: RTSP stream processing and frame preprocessing.</li>
+                <li><strong>AI Inference Core</strong>: Specialized modules for each vision task with optimized inference engines.</li>
+                <li><strong>API Layer</strong>: REST/gRPC endpoints for real-time results and event alerts.</li>
+              </ul>
+              <div class="badge-row mt-3">
+                <span class="badge">Modular</span>
+                <span class="badge">Scalable</span>
+                <span class="badge">Edge/Cloud Ready</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNOLOGIES & DATA -->
+      <section id="tech">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">The Technical Foundation of System</h2>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-headline">Technology Stack</h3>
+            <div class="tech-grid mt-2">
+              <div class="tech-card">
+                <div class="card-label">Modeling</div>
+                <div class="card-title-sm">PyTorch / PyTorch Lightning</div>
+                <p class="card-text-sm">
+                  Deep learning model training and development framework.
+                </p>
+              </div>
+              <div class="tech-card">
+                <div class="card-label">Serving</div>
+                <div class="card-title-sm">FastAPI / gRPC</div>
+                <p class="card-text-sm">
+                  High-performance API serving with batch and streaming inference support.
+                </p>
+              </div>
+              <div class="tech-card">
+                <div class="card-label">Infrastructure</div>
+                <div class="card-title-sm">Docker / TensorRT</div>
+                <p class="card-text-sm">
+                  Containerized deployment with GPU optimization for cloud and on-premise.
+                </p>
+              </div>
+              <div class="tech-card">
+                <div class="card-label">Monitoring</div>
+                <div class="card-title-sm">Prometheus / Grafana</div>
+                <p class="card-text-sm">
+                  Performance monitoring: latency, throughput, and system metrics.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNIQUES & ACCELERATION -->
+      <section id="techniques">
+        <div class="container text-justify">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Inference Optimization and Deployment Stack</h2>
+            </div>
+            <p class="section-kicker">
+              Optimized inference and streaming pipeline: ONNX, TensorRT, Docker, Kafka, gRPC, Triton, RTSP/FFmpeg, CUDA.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="card-headline">Acceleration & Infrastructure Stack</h3>
+            <p class="card-description">
+              Multi-layer optimization combining model format, GPU acceleration, containerization, streaming, and RPC.
+            </p>
+            <div class="tech-grid">
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://miro.medium.com/1*F7bYkmBtbZwyWAB1g6E4JA.png" alt="ONNX">
+                </div>
+                <div class="tech-content">
+                  <strong>ONNX</strong>: Model format standardization for cross-platform inference.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://docscontent.nvidia.com/dims4/default/31e9ab4/2147483647/strip/true/crop/980x552+105+0/resize/1000x563!/quality/90/?url=https%3A%2F%2Fk3-prod-nvidia-docs.s3.us-west-2.amazonaws.com%2Fbrightspot%2F1e%2Fcb%2F053bae0a4f15a0672037a721be67%2Ftensorrt-logo.png" alt="TensorRT">
+                </div>
+                <div class="tech-content">
+                  <strong>TensorRT</strong>: GPU-optimized engine compilation for reduced latency.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://assets.nvidiagrid.net/ngc/logos/Triton-Inference-Server.png" alt="Triton Inference Server">
+                </div>
+                <div class="tech-content">
+                  <strong>Triton Inference Server</strong>: Efficient model serving with dynamic batching and ensemble support.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Nvidia_CUDA_Logo.jpg" alt="CUDA">
+                </div>
+                <div class="tech-content">
+                  <strong>CUDA</strong>: GPU parallel computing for real-time processing.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://1000logos.net/wp-content/uploads/2021/11/Docker-Logo.png" alt="Docker">
+                </div>
+                <div class="tech-content">
+                  <strong>Docker</strong>: Containerization for consistent deployment across environments.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://svn.apache.org/repos/asf/kafka/site/logos/originals/png/WIDE%20-%20Black%20on%20Transparent.png" alt="Kafka">
+                </div>
+                <div class="tech-content">
+                  <strong>Kafka</strong>: Distributed streaming and event queuing for ingestion & alerts.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2019/11/grpc-icon-color-1.png" alt="gRPC">
+                </div>
+                <div class="tech-content">
+                  <strong>gRPC</strong>: High-performance RPC for inference results and alerts.
+                </div>
+              </div>
+            
+              <div class="tech-item">
+                <div class="tech-logo">
+                  <img src="https://download.logo.wine/logo/FFmpeg/FFmpeg-Logo.wine.png" alt="RTSP + FFmpeg">
+                </div>
+                <div class="tech-content">
+                  <strong>RTSP + FFmpeg</strong>: Camera stream ingestion and transcoding as needed.<br>
+                  <small>(FFmpeg logo used to represent the RTSP/FFmpeg stack)</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEMO SECTION -->
+      <section id="demo">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Pythera in Action</h2>
+            </div>
+          </div>
+
+          <div class="videos-grid">
+            <div class="video-card">
+              <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/0qvr_ylNhV4" title="PEOPLE DETECTION" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-footer">
+                <div>
+                  <div class="highlight">Object Detection</div>
+                  <div>Multi-class detection with bounding boxes and confidence scores.</div>
+                </div>
+                <a class="video-link" href="https://www.youtube.com/watch?v=0qvr_ylNhV4" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/GxVjDnGwH_w" title="COUNTING PEOPLE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-footer">
+                <div>
+                  <div class="highlight">Counting</div>
+                  <div>Object counting within defined zones.</div>
+                </div>
+                <a class="video-link" href="https://www.youtube.com/watch?v=GxVjDnGwH_w" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/F8lt6Qv4ZEU" title="POSE ESTIMATION" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-footer">
+                <div>
+                  <div class="highlight">Pose Estimation</div>
+                  <div>Human skeleton keypoint detection supporting fall recognition.</div>
+                </div>
+                <a class="video-link" href="https://www.youtube.com/watch?v=F8lt6Qv4ZEU" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/7Iy7T7dJfds" title="FALL RECOGNITION" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-footer">
+                <div>
+                  <div class="highlight">Fall Detection</div>
+                  <div>Real-time fall event alerts for workplace safety.</div>
+                </div>
+                <a class="video-link" href="https://www.youtube.com/watch?v=7Iy7T7dJfds" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/tgZ9Jix4y-Y" title="FIRE DETECTION" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-footer">
+                <div>
+                  <div class="highlight">Fire & Smoke Alert</div>
+                  <div>Early fire and smoke detection.</div>
+                </div>
+                <a class="video-link" href="https://www.youtube.com/watch?v=tgZ9Jix4y-Y" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/OXgJCjYip04" title="FACE RECOGNITION" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-footer">
+                <div>
+                  <div class="highlight">Face Recognition</div>
+                  <div>Identity verification, whitelist/blacklist, and access control.</div>
+                </div>
+                <a class="video-link" href="https://www.youtube.com/watch?v=OXgJCjYip04" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERFORMANCE EVALUATION -->
+      <section id="evaluation">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Quantitative Benchmarks & Analysis</h2>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-headline">Evaluation Methodology</h3>
+            <p class="card-description text-justify">
+              Benchmarking conducted on NVIDIA RTX 2080 Ti (12GB) with TensorRT FP16 optimization. 
+              Performance metrics measured using Per Analyzer: end-to-end inference latency and throughput (FPS).
+            </p>
+          </div>
+
+          <div class="card mt-4">
+            <h3 class="card-headline">Performance Metrics</h3>
+            <ul class="bullet-list text-justify">
+              <li>
+                <strong>Concurrency</strong>: Simultaneous inference requests. Higher concurrency simulates multi-stream production scenarios.
+              </li>
+              <li>
+                <strong>Throughput</strong>: Inferences per second (FPS). Higher throughput indicates better system efficiency and resource utilization.
+              </li>
+              <li>
+                <strong>Batch Size</strong>: Frames grouped per inference. Optimal batch size balances throughput and latency while avoiding GPU saturation.
+              </li>
+            </ul>
+          </div>
+
+          <div class="media-grid mt-4">
+            <div class="media-card" data-image-src="images/detection.png">
+              <img src="images/detection.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Detection</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/reid.png">
+              <img src="images/reid.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model ReID</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/pose.png">
+              <img src="images/pose.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Pose Estimation</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/action_recognition.png">
+              <img src="images/action_recognition.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Action Recognition</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/face_detection.png">
+              <img src="images/face_detection.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Face Detection</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/face_recognition.png">
+              <img src="images/face_recognition.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Face Recognition</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/fire_detection.png">
+              <img src="images/fire_detection.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Fire Detection</strong><br>
+              </div>
+            </div>
+            <div class="media-card" data-image-src="images/fire_classification.png">
+              <img src="images/fire_classification.png" alt="Per Analyzer benchmark" />
+              <div class="media-caption">
+                <strong>Model Fire Classifier</strong><br>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Zoom Overlay -->
+          <div class="zoom-overlay" id="zoomOverlay">
+            <img class="zoom-image" id="zoomImage" src="" alt="Zoomed image" />
+          </div>
+          <div class="zoom-close" id="zoomClose">          </div>
+          
+          <!-- Zoom Overlay -->
+          <div class="zoom-overlay" id="zoomOverlay">
+            <img class="zoom-image" id="zoomImage" src="" alt="Zoomed image" />
+          </div>
+          <div class="zoom-close" id="zoomClose"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <span>© <span id="year"></span> Pythera AI Detection System.</span>
+          <span class="muted">
+            Project showcase · Source code is closed; only demos and documentation are shared publicly.
+          </span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Contact Me -->
+  <div class="contact-me">
+      <a href="https://github.com/tanmainhat0502" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         aria-label="GitHub" 
+         class="contact-icon github"
+         title="GitHub">
+          <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/tan-mai-nhat-09a80b301/" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         aria-label="LinkedIn" 
+         class="contact-icon linkedin"
+         title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:nhattan0502@gmail.com" 
+         aria-label="Email" 
+         class="contact-icon email"
+         title="Email">
+          <i class="fas fa-envelope"></i>
+          <span class="contact-tooltip email-tooltip">nhattan0502@gmail.com</span>
+      </a>
+      <a href="tel:0858061644" 
+         aria-label="Phone" 
+         class="contact-icon phone"
+         title="Phone">
+          <i class="fas fa-phone"></i>
+          <span class="contact-tooltip phone-tooltip">0858061644</span>
+      </a>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+    
+    // Smooth Scroll Script
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Zoom effect for Performance Metrics images
+    const performanceCards = document.querySelectorAll('#evaluation .media-grid .media-card');
+    const zoomOverlay = document.getElementById('zoomOverlay');
+    const zoomImage = document.getElementById('zoomImage');
+    const zoomClose = document.getElementById('zoomClose');
+    let showTimeout = null;
+    let hideTimeout = null;
+    let isZoomActive = false;
+    let currentCard = null;
+
+    function showZoom(imageSrc) {
+        // Clear any pending hide
+        if (hideTimeout) {
+            clearTimeout(hideTimeout);
+            hideTimeout = null;
+        }
+        
+        zoomImage.src = imageSrc;
+        zoomOverlay.classList.add('active');
+        zoomClose.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        isZoomActive = true;
+    }
+
+    function hideZoom() {
+        // Clear any pending show
+        if (showTimeout) {
+            clearTimeout(showTimeout);
+            showTimeout = null;
+        }
+        
+        // Only hide if not hovering over overlay or close button
+        hideTimeout = setTimeout(() => {
+            if (!zoomOverlay.matches(':hover') && !zoomClose.matches(':hover')) {
+                zoomOverlay.classList.remove('active');
+                zoomClose.classList.remove('active');
+                document.body.style.overflow = '';
+                isZoomActive = false;
+                currentCard = null;
+            }
+        }, 200);
+    }
+
+    if (performanceCards.length > 0 && zoomOverlay && zoomImage && zoomClose) {
+        performanceCards.forEach(card => {
+            const img = card.querySelector('img');
+            const imageSrc = card.getAttribute('data-image-src') || img.src;
+
+            // Mouse enter on card or image
+            card.addEventListener('mouseenter', function(e) {
+                currentCard = card;
+                if (showTimeout) {
+                    clearTimeout(showTimeout);
+                }
+                if (hideTimeout) {
+                    clearTimeout(hideTimeout);
+                    hideTimeout = null;
+                }
+                showTimeout = setTimeout(() => {
+                    showZoom(imageSrc);
+                }, 200);
+            });
+
+            // Mouse leave from card
+            card.addEventListener('mouseleave', function(e) {
+                // Only hide if moving to overlay area, not if staying on card
+                const relatedTarget = e.relatedTarget;
+                if (!zoomOverlay.contains(relatedTarget) && relatedTarget !== zoomOverlay && relatedTarget !== zoomClose) {
+                    hideZoom();
+                }
+            });
+        });
+
+        // Keep zoom when hovering over overlay (don't hide)
+        zoomOverlay.addEventListener('mouseenter', function() {
+            if (hideTimeout) {
+                clearTimeout(hideTimeout);
+                hideTimeout = null;
+            }
+        });
+
+        zoomOverlay.addEventListener('mouseleave', function() {
+            hideZoom();
+        });
+
+        // Close on overlay click (background black)
+        zoomOverlay.addEventListener('click', function(e) {
+            // Only close if clicking directly on overlay, not on the image
+            if (e.target === zoomOverlay) {
+                if (showTimeout) {
+                    clearTimeout(showTimeout);
+                }
+                if (hideTimeout) {
+                    clearTimeout(hideTimeout);
+                }
+                zoomOverlay.classList.remove('active');
+                zoomClose.classList.remove('active');
+                document.body.style.overflow = '';
+                isZoomActive = false;
+                currentCard = null;
+            }
+        });
+
+        // Close button click
+        zoomClose.addEventListener('click', function(e) {
+            e.stopPropagation();
+            if (showTimeout) {
+                clearTimeout(showTimeout);
+            }
+            if (hideTimeout) {
+                clearTimeout(hideTimeout);
+            }
+            zoomOverlay.classList.remove('active');
+            zoomClose.classList.remove('active');
+            document.body.style.overflow = '';
+            isZoomActive = false;
+            currentCard = null;
+        });
+
+        // ESC key to close
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && isZoomActive) {
+                if (showTimeout) {
+                    clearTimeout(showTimeout);
+                }
+                if (hideTimeout) {
+                    clearTimeout(hideTimeout);
+                }
+                zoomOverlay.classList.remove('active');
+                zoomClose.classList.remove('active');
+                document.body.style.overflow = '';
+                isZoomActive = false;
+                currentCard = null;
+            }
+        });
+    }
+  </script>
+</body>
+</html>
